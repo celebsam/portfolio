@@ -69,52 +69,6 @@ export const engineeringPillars = [
 export const projects = [
   {
     id: 1,
-    title: "Bidclover",
-    subtitle: "E-Commerce & Marketplace Platform",
-    category: "web",
-    description:
-      "Full-scale e-commerce marketplace platform built with Next.js and TypeScript. Transformed the platform into a high-performance shopping cart experience, leveraging Incremental Static Regeneration (ISR) to achieve sub-2.5s LCP across product pages.",
-    image: "/images/bideclovere.png",
-    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "ISR"],
-    source: "https://bidclover.com",
-    visit: "https://www.bidclover.com",
-    access: "private",
-    type: "website",
-    caseStudy: {
-      role: "Lead Frontend Engineer",
-      timeline: "Aug 2023 – Present",
-      problem:
-        "The legacy bidding interface needed conversion to a high-converting, scalable e-commerce marketplace with dynamic product filtering and fast page load times.",
-      solution:
-        "Architected a Next.js application with TypeScript, implementing ISR for thousands of product pages and optimizing bundle size to achieve an LCP under 2.5 seconds.",
-      metrics: ["LCP < 2.5s", "90+ Lighthouse Score", "ISR Enabled"],
-    },
-  },
-  {
-    id: 2,
-    title: "Iyaloja Logistics App",
-    subtitle: "Location-Aware E-Commerce Mobile App",
-    category: "app",
-    description:
-      "Cross-platform React Native mobile application connecting buyers and vendors. Features real-time location-based listing discovery, Google Maps integration, search autocomplete, and push notifications.",
-    image: "/images/photo-collage.png",
-    tags: ["React Native", "TypeScript", "Google Maps API", "Node.js", "MongoDB"],
-    source: "https://github.com/celebsam",
-    visit: "https://play.google.com/store/apps/details?id=com.iyalojalogistics",
-    access: "private",
-    type: "app",
-    caseStudy: {
-      role: "Mobile Frontend Engineer",
-      timeline: "2022 – 2023",
-      problem:
-        "Field vendors and buyers needed a dependable mobile interface to discover nearby listings and track orders in areas with fluctuating network connectivity.",
-      solution:
-        "Engineered a React Native mobile app with offline-first data caching, location search autocomplete via Google Maps API, and managed release pipelines for Google Play Store.",
-      metrics: ["Shipped to Google Play", "Location Autocomplete", "Offline Support"],
-    },
-  },
-  {
-    id: 3,
     title: "Niishcloud Web Services",
     subtitle: "Cloud Hosting & Domain Registration Platform",
     category: "web",
@@ -137,7 +91,76 @@ export const projects = [
     },
   },
   {
+    id: 2,
+    title: "AI Chatbot",
+    subtitle: "Full-Stack AI Chatbot (Next.js & Python Flask)",
+    category: "web",
+    description:
+      "Full-stack AI chatbot application built with Next.js 16 (App Router, React 19, TypeScript, Tailwind CSS 4) and a Python Flask backend powered by the Groq API for fast, conversational intelligence, trivia, and facts.",
+    image: "/images/celebsam-chatbot.png",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Python", "Flask", "Groq API"],
+    source: "https://github.com/celebsam/chatbot-app",
+    visit: "https://chatbot-app-sg.vercel.app/",
+    access: "public",
+    type: "website",
+    caseStudy: {
+      role: "Full-Stack Engineer",
+      timeline: "2026",
+      problem:
+        "Users needed an engaging, low-latency conversational interface to explore topics, facts, and trivia with rich markdown responses.",
+      solution:
+        "Built a Next.js App Router frontend with TypeScript, Tailwind CSS, and react-markdown, paired with a Python Flask API using the OpenAI SDK configured for Groq and tiktoken.",
+      metrics: ["Groq-Powered Inference", "Next.js + Flask Architecture", "Markdown Streaming UI"],
+    },
+  },
+  {
+    id: 3,
+    title: "Bidclover",
+    subtitle: "E-Commerce & Marketplace Platform",
+    category: "web",
+    description:
+      "Full-scale e-commerce marketplace platform built with Next.js and TypeScript. Transformed the platform into a high-performance shopping cart experience, leveraging Incremental Static Regeneration (ISR) to achieve sub-2.5s LCP across product pages.",
+    image: "/images/bideclovere.png",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "ISR"],
+    source: "https://bidclover.com",
+    visit: "https://www.bidclover.com",
+    access: "private",
+    type: "website",
+    caseStudy: {
+      role: "Lead Frontend Engineer",
+      timeline: "Aug 2023 – Present",
+      problem:
+        "The legacy bidding interface needed conversion to a high-converting, scalable e-commerce marketplace with dynamic product filtering and fast page load times.",
+      solution:
+        "Architected a Next.js application with TypeScript, implementing ISR for thousands of product pages and optimizing bundle size to achieve an LCP under 2.5 seconds.",
+      metrics: ["LCP < 2.5s", "90+ Lighthouse Score", "ISR Enabled"],
+    },
+  },
+  {
     id: 4,
+    title: "Iyaloja Logistics App",
+    subtitle: "Location-Aware E-Commerce Mobile App",
+    category: "app",
+    description:
+      "Cross-platform React Native mobile application connecting buyers and vendors. Features real-time location-based listing discovery, Google Maps integration, search autocomplete, and push notifications.",
+    image: "/images/photo-collage.png",
+    tags: ["React Native", "TypeScript", "Google Maps API", "Node.js", "MongoDB"],
+    source: "https://github.com/celebsam",
+    visit: "https://play.google.com/store/apps/details?id=com.iyalojalogistics",
+    access: "private",
+    type: "app",
+    caseStudy: {
+      role: "Mobile Frontend Engineer",
+      timeline: "2022 – 2023",
+      problem:
+        "Field vendors and buyers needed a dependable mobile interface to discover nearby listings and track orders in areas with fluctuating network connectivity.",
+      solution:
+        "Engineered a React Native mobile app with offline-first data caching, location search autocomplete via Google Maps API, and managed release pipelines for Google Play Store.",
+      metrics: ["Shipped to Google Play", "Location Autocomplete", "Offline Support"],
+    },
+  },
+  {
+    id: 5,
     title: "Cork-Dorx",
     subtitle: "Custom WordPress Culinary & Tasting Experience Platform",
     category: "wordpress",
@@ -158,7 +181,7 @@ export const projects = [
         "Designed and engineered a custom WordPress platform featuring responsive hero sliders, intuitive tasting inquiry forms, image optimization for fast mobile loading, and local SEO.",
       metrics: ["Sub-2s Page Load", "Custom WordPress Theme", "Tasting Reservation Flow"],
     },
-  }
+  },
 ];
 
 export const experiences = [
@@ -277,5 +300,19 @@ export const testimonials = [
     quote:
       "Samuel's technical ownership is unmatched. From Next.js SSR migrations to Zustand state refactoring, his code is clean, well-documented, and built to scale.",
     initials: "DN",
+  },
+];
+
+export const certifications = [
+  {
+    id: 1,
+    title: "Mastering Model Mechanics",
+    issuer: "Mercor",
+    date: "November 24, 2026",
+    credentialId: "MRC-2026-VWGM8YEV",
+    verifyUrl: "https://work.mercor.com/learn/verify/MRC-2026-VWGM8YEV",
+    description:
+      "Demonstrating rigor, calibration, and clarity in AI agent evaluation.",
+    image: "/images/mercor-certificate.jpg",
   },
 ];
