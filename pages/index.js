@@ -1,6 +1,7 @@
 import Head from "next/head";
 import { useRef } from "react";
 import AboutMe from "../components/AboutMe/AboutMe";
+import Certifications from "../components/Certifications/Certifications";
 import ContactMe from "../components/ContactMe/ContactMe";
 import Experience from "../components/Experience/Experience";
 import EngineeringImpact from "../components/EngineeringImpact/EngineeringImpact";
@@ -147,6 +148,8 @@ export default function Home() {
           <MySkills skillRef={skillRef} />
           <SectionDivider />
           <AboutMe aboutRef={aboutRef} scrollHandler={scrollHandler} />
+          <SectionDivider />
+          <Certifications />
           <SectionDivider />
           <Testimonials />
           <SectionDivider />
